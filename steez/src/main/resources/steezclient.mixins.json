@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "hu.steez.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["EntityMixin", "PlayerListHudMixin", "SkinMixin", "LivingLabelMixin", "EntityLabelMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
